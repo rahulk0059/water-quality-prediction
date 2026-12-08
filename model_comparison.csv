@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1
+Baseline (always 0),0.61,0.0,0.0,0.0
+Logistic Regression,0.61,0.0,0.0,0.0
+Decision Tree,0.636,0.589,0.219,0.319
+Random Forest,0.674,0.662,0.336,0.446
